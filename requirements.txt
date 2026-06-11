@@ -1,0 +1,8 @@
+aiogram>=3.13.0
+sqlalchemy[asyncio]>=2.0.30
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1
+loguru>=0.7.2
+aiofiles>=23.2.1
+aiosmtplib>=3.0.1
+pytz>=2024.1
